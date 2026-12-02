@@ -5,7 +5,7 @@ flags Westgard rule violations in laboratory QC data.
 
 **Note:** This project uses **simulated data only**. It contains no patient information.
 
-![Levey-Jennings chart](levey_jennings_example.png)
+![Levey-Jennings chart](levey_jennings_R.png)
 
 ## What it does
 - Reads daily QC results (date, value) from a CSV file
