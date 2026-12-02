@@ -37,5 +37,5 @@ R (tidyverse, ggplot2), data cleaning, quality control, Westgard rules,
 data visualisation.
 
 ## Author
-[Your name], Medical Laboratory Technologist, [City, Country]
-[LinkedIn or email]
+Masheti Leah Achitsa, Medical Laboratory Scientist, Nairobi, Kenya
+marshettieleah@gmail.com
